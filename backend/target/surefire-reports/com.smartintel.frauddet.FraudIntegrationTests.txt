@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.smartintel.frauddet.FraudIntegrationTests
+-------------------------------------------------------------------------------
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 9.429 s -- in com.smartintel.frauddet.FraudIntegrationTests
